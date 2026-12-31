@@ -1,0 +1,4 @@
+{"name":"linguareader","version":"1.0.0","private":true,
+"scripts":{"postinstall":"node scripts/copy-pdf.mjs","dev":"next dev","build":"next build","start":"next start"},
+"dependencies":{"next":"^15.5.9","react":"^19.2.1","react-dom":"^19.2.1","pdfjs-dist":"4.10.38","tesseract.js":"^6.0.1","franc-min":"^6.2.0"},
+"devDependencies":{"typescript":"^5.7.0","@types/react":"^19","@types/react-dom":"^19","@types/node":"^22"}}
